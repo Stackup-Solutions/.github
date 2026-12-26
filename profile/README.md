@@ -72,8 +72,11 @@ Dates, guest check, agreement and payment in one visit.
 
 | Product | What it does |
 | :-- | :-- |
+| **10-4 Global Logistics** | Shippers price freight online, compare carriers and pay in one place. |
+| **Sarge** | Legal answers for police officers, matched to their jurisdiction. |
+| **Seller Genius AI** | Voice agents that make and answer real estate sales calls. |
+| **Chairboss** | Booking and business management for service providers, with AI built in. |
 | **Paddlewar** | Runs a nationwide pickleball league: teams, schedules and memberships. |
-| **DealFlow AI** | Follows up missed dealership leads and books the appointment. |
 | **Dental Mastery Dynamics** | Daily numbers for dental practices, with an assistant that answers questions about them. |
 | **VerifyScript** | Checks a patient's medication list for risky combinations. |
 | **Kruzee** | Lesson booking and tracking for driving instructors. |
