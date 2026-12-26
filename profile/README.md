@@ -110,6 +110,50 @@ Dates, guest check, agreement and payment in one visit.
 
 Stackup was founded in 2020 by [Hamza Yaseen](https://github.com/Hamzzay). The company is registered in Austin, Texas, with engineers in Pakistan who work US hours. You own the code, the data and the documentation.
 
+### Questions people ask us
+
+<details>
+<summary><b>What is Stackup Solutions?</b></summary>
+
+Stackup Solutions is a software company that builds AI workflows, AI voice agents and custom software for service businesses in the US. It was founded in 2020 by Hamza Yaseen and is registered in Austin, Texas.
+
+</details>
+
+<details>
+<summary><b>Which industries do you work with?</b></summary>
+
+Mostly field service, freight and logistics, staffing, dental and healthcare, legal and real estate. We have also built software for sports, education, automotive and hospitality.
+
+</details>
+
+<details>
+<summary><b>Can AI work with the software we already have?</b></summary>
+
+Usually. We connect it to your CRM, TMS, ATS, accounting or practice software. What is possible depends on what each one allows, so we check that before you commit.
+
+</details>
+
+<details>
+<summary><b>Can you replace our CRM, TMS or ATS?</b></summary>
+
+Yes. We move your data, keep the way you work, and hand over a system you own, with no seat licenses from us. If your current tool only needs a better connection, we say so.
+
+</details>
+
+<details>
+<summary><b>How long does it take?</b></summary>
+
+One focused workflow can be live in weeks. A full system is built in parts, so your team is using the first part before the last one is finished.
+
+</details>
+
+<details>
+<summary><b>Who owns the code?</b></summary>
+
+You do. The code, the data and the documentation.
+
+</details>
+
 ### Talk to us
 
 Show us how the work gets done today. In a free 30 minute call we tell you what we would build first, and what we would leave alone.
