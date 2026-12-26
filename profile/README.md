@@ -1,29 +1,114 @@
-# 🚀 Welcome to Stackup Solutions
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/header-dark.svg">
+  <img alt="Stackup Solutions. AI workflows that cut the manual work. Custom software you own, not rent." src="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/header-light.svg" width="100%">
+</picture>
 
-### Engineering the Future with SaaS, AI & Custom Solutions.
+We build for US service businesses that have outgrown spreadsheets, manual admin and software that doesn't fit how they work. Field service, freight, staffing, healthcare, legal and real estate, mostly.
 
-At **Stackup Solutions**, we don’t just write code—we engineer **scalable digital** for **Startups**, **SaaS**, 𝐚𝐧𝐝 **Enterprises**. Whether it’s **AI-driven automation**, **Web & Mobile apps**, 𝐨𝐫 **Custom software**, we create solutions that don’t just work—they drive growth. 
+Some need AI in the tools they already have. Others need one system in place of five. We do both, and a person still makes the decisions that matter.
 
-We’ve helped **100+ businesses** turn ideas into reality by focusing on scalability, automation, and seamless execution—leveraging the latest in AI, ML, and cloud-based architectures.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/numbers-dark.svg">
+  <img alt="500+ projects delivered, 300+ clients, started in 2020, 4.9 rating on Clutch" src="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/numbers-light.svg" width="100%">
+</picture>
 
-## 🌟 What We Bring to the Table
-- **💡 SaaS & Custom Software Development** – Scalable platforms built on Node.js, Python, Laravel, and GoLang
-- **🤖 AI & Machine Learning** – AI-powered chatbots, GPT-based AI agents, automation, and analytics
-- **📱 Web & Mobile App Development** – High-performance apps using React.js, Next.js, Vue.js, Nuxt.js, React Native, and Flutter
-- **🔗 Blockchain & Web3 Solutions** – Secure smart contracts, NFT platforms, and DeFi applications
-- **🎨 UI/UX & Product Strategy** – Conversion-driven designs for higher engagement
-- **🛠 Software QA & Testing** – Ensuring stability, security, and long-term performance
-- **👨‍💻 On-Demand Developers** – Scale your team with top-tier engineers in AI, full-stack, and mobile development
+### What we do
 
-## 🏆 Why Clients Partner With Us?  
-- ✔ 100+ clients, 120+ projects, 35+ long-term collaborations.
-- ✔ Tech & Business Alignment – We don’t just develop; we align tech with growth strategy.
-- ✔ Scalability-First Approach – Everything we build is designed to scale.
-- ✔ Results-Driven Execution – We don’t just code—we deliver impact. 
+| | |
+| :-- | :-- |
+| **AI workflow automation** | The steps between your tools: calls, emails, forms and documents. |
+| **AI voice agents** | They answer, book and pass urgent callers to a person, by your rules. |
+| **AI agents and chatbots** | They find the record, send the file and book the time, only where you allow it. |
+| **AI inside your current software** | Connected to your CRM, TMS, ATS, accounting system or documents. |
+| **Custom software and web apps** | One system for customers, jobs, schedules and billing. |
+| **CRM, TMS and ATS replacement** | Your data moved, your process kept, no seat licenses from us. |
+| **Mobile apps** | For crews, drivers and customers. |
+| **AI products and MVPs** | From a first version to a product you can sell. |
 
-## 📬 Get in Touch  
-- 💻 Website: [Stackup Solutions](https://stackupsolutions.com/)
-- 📢 LinkedIn: [Stackup Solutions on LinkedIn](https://www.linkedin.com/company/stackup-solutions/)
-- ✉ Email: info@stackupsolutions.com
+### Systems we've built
 
-> **Join us in shaping the future of technology!** 🚀  
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/freight.webp" alt="Freight quote desk, shown with sample data" width="100%"><br>
+<b>Freight quote desk</b><br>
+Six services priced at once, with payment and tracking.
+</td>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/dental.webp" alt="Dental front desk, shown with sample data" width="100%"><br>
+<b>Dental front desk</b><br>
+Takes the after hours calls. 20 hours a week back for the team.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/dispatch.webp" alt="Crew scheduling, shown with sample data" width="100%"><br>
+<b>Crew scheduling</b><br>
+Moves paving jobs when rain is coming.
+</td>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/auth.webp" alt="Prior authorization, shown with sample data" width="100%"><br>
+<b>Prior authorization</b><br>
+Prepares each request, so a nurse can decide.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/rfq.webp" alt="Carrier quotes, shown with sample data" width="100%"><br>
+<b>Carrier quotes</b><br>
+Parcel shippers post once and compare the replies.
+</td>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/stay.webp" alt="Direct booking, shown with sample data" width="100%"><br>
+<b>Direct booking</b><br>
+Dates, guest check, agreement and payment in one visit.
+</td>
+</tr>
+</table>
+
+<sub>Built for client businesses. The screens are redrawn with sample data.</sub>
+
+### Products our clients run
+
+| | |
+| :-- | :-- |
+| **Paddlewar** | Runs a nationwide pickleball league: teams, schedules and memberships. |
+| **DealFlow AI** | Follows up missed dealership leads and books the appointment. |
+| **Dental Mastery Dynamics** | Daily numbers for dental practices, with an assistant that answers questions about them. |
+| **VerifyScript** | Checks a patient's medication list for risky combinations. |
+| **Kruzee** | Lesson booking and tracking for driving instructors. |
+| **ThreadLab** | Turns a written idea into clothing mockups ready for a factory. |
+
+### What changed for clients
+
+* **30% more booked appointments** at a nationwide fencing company, with an AI voice agent.
+* **20 hours a week back** for the front desk of a family dental practice.
+* **Over 70% less scheduling work** at a tournament company, reported on Clutch.
+
+> "The AI phone agent handles calls and bookings on its own, which has saved us hours every week."
+>
+> **Bob Wyss**, Rock County Sealcoat
+
+### How a project runs
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/steps-dark.svg">
+  <img alt="How a project runs: a free review, one workflow, the full system, then support" src="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/steps-light.svg" width="100%">
+</picture>
+
+### What we work with
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/stack-dark.svg">
+  <img alt="OpenAI, Claude, Llama, LangChain, n8n, Next.js, React, Vue, Flutter, TypeScript, Node.js, NestJS, Python, Laravel, Go, PostgreSQL, MongoDB, Redis, AWS, Google Cloud" src="https://raw.githubusercontent.com/Stackup-Solutions/.github/main/profile/assets/stack-light.svg" width="100%">
+</picture>
+
+### Who you work with
+
+Stackup was founded in 2020 by [Hamza Yaseen](https://github.com/Hamzzay). The company is registered in Austin, Texas, with engineers in Pakistan who work US hours. You own the code, the data and the documentation.
+
+### Talk to us
+
+Show us how the work gets done today. In a free 30 minute call we tell you what we would build first, and what we would leave alone.
+
+[stackupsolutions.com](https://stackupsolutions.com) · [hello@stackupsolutions.com](mailto:hello@stackupsolutions.com) · [LinkedIn](https://www.linkedin.com/company/stackup-solutions/) · [Clutch](https://clutch.co/profile/stackup-solutions-0)
