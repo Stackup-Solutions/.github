@@ -14,7 +14,7 @@ Some need AI in the tools they already have. Others need one system in place of 
 
 ### What we do
 
-| | |
+| Service | What it covers |
 | :-- | :-- |
 | **AI workflow automation** | The steps between your tools: calls, emails, forms and documents. |
 | **AI voice agents** | They answer, book and pass urgent callers to a person, by your rules. |
@@ -70,7 +70,7 @@ Dates, guest check, agreement and payment in one visit.
 
 ### Products our clients run
 
-| | |
+| Product | What it does |
 | :-- | :-- |
 | **Paddlewar** | Runs a nationwide pickleball league: teams, schedules and memberships. |
 | **DealFlow AI** | Follows up missed dealership leads and books the appointment. |
